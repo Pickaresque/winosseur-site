@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://winosseur.com/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://winosseur.com/about.html</loc>
@@ -132,8 +132,12 @@
     <lastmod>2026-12-23</lastmod>
   </url>
   <url>
+    <loc>https://winosseur.com/posts/which-wines-in-my-collection-should.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
     <loc>https://winosseur.com/answers</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://winosseur.com/wine/</loc>
