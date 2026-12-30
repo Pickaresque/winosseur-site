@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en" class="friend">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Keep your wine in Winosseur</title>
+<meta name="description" content="Every bottle you own in one place, free. Show it a bottle and Winey says what it’s worth.">
+<meta property="og:title" content="Keep your wine in Winosseur">
+<meta property="og:description" content="Every bottle you own in one place, free. Show it a bottle and Winey says what it’s worth.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://winosseur.com/shots/friend-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://winosseur.com/friend">
+<meta property="og:url" content="https://winosseur.com/friend">
+<style>
+  :root{
+    --bg:#0A0A0A; --panel:#141414; --card:#1A1A1A; --line:#2A2A2A;
+    --cream:#E5E3D8; --muted:#A3A3A3; --dim:#999999; --burgundy:#8B1C31; --warm:#C9BEB0;
+    --sans:system-ui,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--cream);font-family:var(--sans);
+    -webkit-font-smoothing:antialiased;line-height:1.55}
+  a{color:var(--warm)}
+  a:hover{color:var(--cream)}
+  .wrap{max-width:860px;margin:0 auto;padding:0 20px}
+  header{padding:72px 0 40px;text-align:center}
+  .mark{font-family:var(--sans);font-weight:700;font-size:15px;letter-spacing:3px;text-transform:uppercase;color:var(--muted);margin:0 0 22px}
+  .kicker{font-family:var(--sans);font-weight:700;font-size:15px;letter-spacing:1px;text-transform:uppercase;color:var(--dim);margin:0 0 22px}
+  h1{font-family:var(--sans);font-size:34px;line-height:1.25;margin:0 0 14px;font-weight:700}
+  .sub{font-size:17px;color:var(--muted);margin:0 0 30px}
+  .cta{display:inline-block;background:var(--burgundy);color:var(--cream);text-decoration:none;
+    font-weight:700;font-size:16px;padding:14px 28px;border-radius:12px}
+  .cta:hover{color:var(--cream);opacity:.9}
+  .free{font-size:13px;color:var(--dim);margin:14px 0 0}
+  .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:22px;padding:34px 0 10px}
+  figure{margin:0}
+  img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+  figcaption{font-family:var(--sans);font-size:14px;color:var(--muted);margin-top:10px;line-height:1.45}
+  h2{font-family:var(--sans);font-size:24px;margin:56px 0 6px;font-weight:700}
+  .lede{color:var(--muted);margin:0 0 20px;font-size:15px}
+  .post{border-top:1px solid var(--line);padding:22px 0 6px}
+  .post h3{font-family:var(--sans);font-size:15px;letter-spacing:1px;text-transform:uppercase;
+    color:var(--dim);margin:0 0 14px;font-weight:700}
+  .qa{margin:0 0 18px}
+  .q{font-weight:700;margin:0 0 5px;font-size:16px}
+  .a{margin:0;color:var(--muted);font-size:15px}
+  .src{font-size:14px;color:var(--dim);margin:14px 0 0}
+  footer{border-top:1px solid var(--line);margin-top:56px;padding:28px 0 64px;color:var(--dim);font-size:14px}
+  footer p{margin:0 0 9px}
+
+  .backlink{display:inline-block;font-size:14px;color:var(--dim);text-decoration:none;margin:0 0 18px}
+  .postmeta{color:var(--dim);font-size:14px;margin:0 0 30px}
+  article h2{font-family:var(--sans);font-size:22px;margin:38px 0 10px;font-weight:700}
+  article p{margin:0 0 18px;font-size:17px;line-height:1.65}
+  article ul{margin:0 0 18px;padding-left:20px;color:var(--cream)}
+  article li{margin:0 0 8px;font-size:17px;line-height:1.6}
+  .sources{border-top:1px solid var(--line);margin-top:44px;padding-top:20px}
+  .sources h2{font-family:var(--sans);font-weight:700;font-size:15px;letter-spacing:1px;text-transform:uppercase;color:var(--dim);margin:0 0 12px}
+  .sources li{font-size:15px;color:var(--muted);margin:0 0 7px}
+  .mirror{font-size:14px;color:var(--dim);margin:18px 0 0}
+  .issues{list-style:none;margin:0;padding:0}
+  .issues li{border-top:1px solid var(--line);padding:18px 0}
+  .issues a{font-family:var(--sans);font-size:19px;text-decoration:none;font-weight:600}
+  .issues .when{display:block;color:var(--dim);font-size:13px;margin:4px 0 0}
+  .issues .blurb{color:var(--muted);font-size:15px;margin:7px 0 0}
+  .creed{color:var(--warm)}
+  .position{color:var(--warm);font-style:italic;margin:0 0 14px}
+  .topbar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0 0}
+  .topbar .home{font-family:var(--sans);font-weight:700;font-size:14px;letter-spacing:3px;text-transform:uppercase;
+    color:var(--muted);text-decoration:none}
+  .cta.small{font-size:14px;padding:10px 18px;border-radius:10px}
+  .topbar .links{display:flex;align-items:center;gap:18px}
+  .topbar .nav{font-size:14px;color:var(--muted);text-decoration:none}
+  .worth{font-family:var(--sans);font-size:44px;font-weight:700;margin:0 0 6px;color:var(--cream)}
+  .verdicts{list-style:none;margin:0;padding:0}
+  .verdicts li{border-top:1px solid var(--line);padding:14px 0;font-size:17px;font-family:var(--sans);font-weight:600}
+  .verdicts li:first-child{border-top:0;padding-top:4px}
+  .wines{list-style:none;margin:0;padding:0}
+  .wines li{border-top:1px solid var(--line);padding:14px 0;display:flex;justify-content:space-between;gap:16px}
+  .wines a{font-family:var(--sans);font-size:18px;text-decoration:none;font-weight:600}
+  .wines .n{color:var(--muted);white-space:nowrap}
+</style>
+<style>
+  .plain .f, .friend .p, .friend .r, .friend.read .u{display:none}
+  .friend.read span.r{display:inline}
+  .friend.read p.r{display:block}
+  .code{font-weight:700;letter-spacing:2px;color:var(--cream)}
+  .how{max-width:520px;margin:18px auto 0;font-size:15px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header style="padding-top:56px">
+    <p class="mark">Winosseur</p>
+    <h1 class="f">Your friend sent you Winosseur. Keep your wine in it.</h1>
+    <h1 class="p">Keep your wine in Winosseur.</h1>
+    <p class="sub" style="max-width:560px;margin:0 auto 18px">Every bottle you own in one place on your iPhone, and when to open each one. That part is free, however many bottles that is.</p>
+    <p class="sub f" style="max-width:560px;margin:0 auto 26px">Show it a bottle and Winey says what it’s worth. That’s a read. Your first three are free, and your friend’s link adds two more.</p>
+    <p class="sub p" style="max-width:560px;margin:0 auto 26px">Show it a bottle and Winey says what it’s worth. That’s a read, and your first three are free.</p>
+    <a class="cta" id="get" href="https://apps.apple.com/us/app/winosseur-wine-sommelier/id6759776756?ppid=5538a7d0-2be7-41b0-a14d-8fc58f52d201">Get the app</a>
+    <p class="how f r">The button copies your friend’s link. After your first answer the app asks if a friend sent you: tap “Paste the link” and the two are yours.</p>
+    <p class="how f">Your friend’s code is <span class="u">the six letters and numbers at the end of this page’s address</span><span class="code r" id="code"></span>. If the app doesn’t ask, or you’d rather type it, open its menu and tap Share your collection.</p>
+    <p class="how f r"><a id="open" href="https://apps.apple.com/us/app/winosseur-wine-sommelier/id6759776756?ppid=5538a7d0-2be7-41b0-a14d-8fc58f52d201">Already have the app? Open it with your friend’s link.</a></p>
+    <p class="how f">The extra reads are for somebody new to Winosseur, in the first two weeks. If you start a trial, your friend gets two as well, for three friends at most.</p>
+  </header>
+  <figure style="max-width:360px;margin:0 auto">
+    <img src="https://winosseur.com/shots/03-your-collection.png" alt="Your whole collection, free. However many bottles that is." width="1290" height="2796">
+  </figure>
+  <footer>
+    <p class="position">Nobody pays Winey to like the wine.</p>
+    <p class="creed">Winey is paid only by the people who drink the wine, never by the people who sell it.</p>
+    <p>
+      <a href="https://winosseur.com/about.html">About</a> &middot;
+      <a href="https://winosseur-privacy.carrd.co">Privacy</a> &middot;
+      <a href="https://winosseur-support.carrd.co">Terms</a>
+    </p>
+  </footer>
+</div>
+<script>
+(function () {
+  var root = document.documentElement, by = function (id) { return document.getElementById(id); };
+  var m = /[?&]c=([A-Za-z0-9]{6})(?![A-Za-z0-9])/.exec(location.search), code = m ? m[1].toUpperCase() : '';
+  if (!/^[BCDFGHJKMNPQRSTVWXYZ23456789]{6}$/.test(code)) { root.className = 'plain'; return; }
+  var link = 'https://winosseur.com/friend?c=' + code;
+  root.className = 'friend read';
+  by('code').textContent = code;
+  by('open').href = 'winosseur://friend?c=' + code;
+  var words = function () { return navigator.clipboard.writeText(link); };
+  var copy = function () {
+    try {
+      if (!navigator.clipboard) return null;
+      if (!window.ClipboardItem || !navigator.clipboard.write) return words();
+      var as = function (type) { return new Blob([link], { type: type }); };
+      return navigator.clipboard.write([new ClipboardItem({ 'text/uri-list': as('text/uri-list'), 'text/plain': as('text/plain') })]).catch(words);
+    } catch (e) { return null; }
+  };
+  by('get').addEventListener('click', function (e) {
+    var to = this.href, gone = false, go = function () { if (!gone) { gone = true; location.href = to; } };
+    var copied = copy();
+    if (!copied) return;
+    e.preventDefault();
+    copied.then(go, go);
+    setTimeout(go, 800);
+  });
+})();
+</script>
+</body>
+</html>
